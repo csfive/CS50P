@@ -4,8 +4,6 @@
 
 哈佛 [CS50P](https://cs50.harvard.edu/python/) 个人作业代码，配套笔记见 [CS Five](https://csfive.netlify.app/cs50p/)。
 
-2022 年的旧记录归档在 [`2022`](https://github.com/csfive/CS50P/tree/2022) 分支。
-
 ## 进度
 
 | 周 | 主题 | 作业 | 代码 | 状态 |
