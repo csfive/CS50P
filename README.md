@@ -9,7 +9,7 @@
 | 周 | 主题 | 作业 | 代码 | 状态 |
 | --- | --- | --- | --- | --- |
 | 0 | [Functions, Variables](https://cs50.harvard.edu/python/weeks/0/) | [Pset 0](https://cs50.harvard.edu/python/psets/0/) | [00-functions](./00-functions) | ✅ |
-| 1 | [Conditionals](https://cs50.harvard.edu/python/weeks/1/) | [Pset 1](https://cs50.harvard.edu/python/psets/1/) | — | ⬜ |
+| 1 | [Conditionals](https://cs50.harvard.edu/python/weeks/1/) | [Pset 1](https://cs50.harvard.edu/python/psets/1/) | [01-conditionals](./01-conditionals) | ✅ |
 | 2 | [Loops](https://cs50.harvard.edu/python/weeks/2/) | [Pset 2](https://cs50.harvard.edu/python/psets/2/) | — | ⬜ |
 | 3 | [Exceptions](https://cs50.harvard.edu/python/weeks/3/) | [Pset 3](https://cs50.harvard.edu/python/psets/3/) | — | ⬜ |
 | 4 | [Libraries](https://cs50.harvard.edu/python/weeks/4/) | [Pset 4](https://cs50.harvard.edu/python/psets/4/) | — | ⬜ |
