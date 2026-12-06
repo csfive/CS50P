@@ -29,7 +29,7 @@
 首次拉取后准备环境：
 
 ```bash
-uv sync                # 按 .python-version + pyproject.toml + uv.lock 安装 Python 3.15.2 与依赖到 .venv
+uv sync   # 安装 Python 与依赖到 .venv
 ```
 
 如需本地跑 `check50` / `style50` / `submit50`，额外安装全局 CLI：

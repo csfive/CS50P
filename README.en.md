@@ -29,7 +29,7 @@ Local syntax checks, script execution, `pytest` runs, `style50` / `check50` chec
 Initial setup after cloning:
 
 ```bash
-uv sync                # Install Python 3.15.2 and dependencies into .venv from .python-version + pyproject.toml + uv.lock
+uv sync   # Install Python and dependencies into .venv
 ```
 
 Optional global CLI tools for `check50`, `style50`, and `submit50`:
