@@ -1,14 +1,14 @@
-# Harvard CS50P
+# Harvard CS50 Python
 
 [中文](./README.md) · English
 
-Personal solutions for Harvard [CS50P](https://cs50.harvard.edu/python/). Notes live at [CS Five](https://csfive.netlify.app/cs50p/).
+Personal solutions for Harvard [CS50 Python](https://cs50.harvard.edu/python/). Notes live at [CS Five](https://csfive.netlify.app/cs50p/).
 
 ## Progress
 
 | Week | Topic | Pset | Code | Status |
 | --- | --- | --- | --- | --- |
-| 0 | [Functions, Variables](https://cs50.harvard.edu/python/weeks/0/) | [Pset 0](https://cs50.harvard.edu/python/psets/0/) | — | ⬜ |
+| 0 | [Functions, Variables](https://cs50.harvard.edu/python/weeks/0/) | [Pset 0](https://cs50.harvard.edu/python/psets/0/) | [00-functions](./00-functions) | ✅ |
 | 1 | [Conditionals](https://cs50.harvard.edu/python/weeks/1/) | [Pset 1](https://cs50.harvard.edu/python/psets/1/) | — | ⬜ |
 | 2 | [Loops](https://cs50.harvard.edu/python/weeks/2/) | [Pset 2](https://cs50.harvard.edu/python/psets/2/) | — | ⬜ |
 | 3 | [Exceptions](https://cs50.harvard.edu/python/weeks/3/) | [Pset 3](https://cs50.harvard.edu/python/psets/3/) | — | ⬜ |
