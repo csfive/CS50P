@@ -10,15 +10,15 @@
 | --- | --- | --- | --- | --- |
 | 0 | [Functions, Variables](https://cs50.harvard.edu/python/weeks/0/) | [Pset 0](https://cs50.harvard.edu/python/psets/0/) | [00-functions](./00-functions) | ✅ |
 | 1 | [Conditionals](https://cs50.harvard.edu/python/weeks/1/) | [Pset 1](https://cs50.harvard.edu/python/psets/1/) | [01-conditionals](./01-conditionals) | ✅ |
-| 2 | [Loops](https://cs50.harvard.edu/python/weeks/2/) | [Pset 2](https://cs50.harvard.edu/python/psets/2/) | — | ⬜ |
-| 3 | [Exceptions](https://cs50.harvard.edu/python/weeks/3/) | [Pset 3](https://cs50.harvard.edu/python/psets/3/) | — | ⬜ |
-| 4 | [Libraries](https://cs50.harvard.edu/python/weeks/4/) | [Pset 4](https://cs50.harvard.edu/python/psets/4/) | — | ⬜ |
-| 5 | [Unit Tests](https://cs50.harvard.edu/python/weeks/5/) | [Pset 5](https://cs50.harvard.edu/python/psets/5/) | — | ⬜ |
-| 6 | [File I/O](https://cs50.harvard.edu/python/weeks/6/) | [Pset 6](https://cs50.harvard.edu/python/psets/6/) | — | ⬜ |
-| 7 | [Regular Expressions](https://cs50.harvard.edu/python/weeks/7/) | [Pset 7](https://cs50.harvard.edu/python/psets/7/) | — | ⬜ |
-| 8 | [Object-Oriented Programming](https://cs50.harvard.edu/python/weeks/8/) | [Pset 8](https://cs50.harvard.edu/python/psets/8/) | — | ⬜ |
-| 9 | [Et Cetera](https://cs50.harvard.edu/python/weeks/9/) | — | — | ⬜ |
-| ✦ | [Final Project](https://cs50.harvard.edu/python/project/) | — | — | ⬜ |
+| 2 | [Loops](https://cs50.harvard.edu/python/weeks/2/) | [Pset 2](https://cs50.harvard.edu/python/psets/2/) | [02-loops](./02-loops) | ✅ |
+| 3 | [Exceptions](https://cs50.harvard.edu/python/weeks/3/) | [Pset 3](https://cs50.harvard.edu/python/psets/3/) | [03-exceptions](./03-exceptions) | ✅ |
+| 4 | [Libraries](https://cs50.harvard.edu/python/weeks/4/) | [Pset 4](https://cs50.harvard.edu/python/psets/4/) | [04-libraries](./04-libraries) | ✅ |
+| 5 | [Unit Tests](https://cs50.harvard.edu/python/weeks/5/) | [Pset 5](https://cs50.harvard.edu/python/psets/5/) | [05-unit-tests](./05-unit-tests) | ✅ |
+| 6 | [File I/O](https://cs50.harvard.edu/python/weeks/6/) | [Pset 6](https://cs50.harvard.edu/python/psets/6/) | [06-file-io](./06-file-io) | ✅ |
+| 7 | [Regular Expressions](https://cs50.harvard.edu/python/weeks/7/) | [Pset 7](https://cs50.harvard.edu/python/psets/7/) | [07-regex](./07-regex) | ✅ |
+| 8 | [Object-Oriented Programming](https://cs50.harvard.edu/python/weeks/8/) | [Pset 8](https://cs50.harvard.edu/python/psets/8/) | [08-oop](./08-oop) | ✅ |
+| 9 | [Et Cetera](https://cs50.harvard.edu/python/weeks/9/) | — | — | ✅ |
+| ✦ | [Final Project](https://cs50.harvard.edu/python/project/) | — | — | ⏸️ |
 
 ## 本地运行
 
