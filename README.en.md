@@ -53,7 +53,7 @@ make clean                # Remove __pycache__ and .pytest_cache
 
 ## Resources
 
-- [Course Home](https://cs50.harvard.edu/python/) · [Official GitHub](https://github.com/cs50)
+- [Course Home](https://cs50.harvard.edu/python/) · [Official GitHub](https://github.com/cs50) · [Gradebook](https://cs50.me/cs50p)
 - [Python Documentation](https://docs.python.org/3/) · [CS50 Docs](https://cs50.readthedocs.io/)
 
 Course materials by David J. Malan ([CC BY-NC-SA 4.0](https://cs50.harvard.edu/python/license/)). This repository contains personal solutions only.

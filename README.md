@@ -53,7 +53,7 @@ make clean                # 清理 __pycache__ 与 .pytest_cache
 
 ## 资源
 
-- [课程主页](https://cs50.harvard.edu/python/) · [官方 GitHub](https://github.com/cs50)
+- [课程主页](https://cs50.harvard.edu/python/) · [官方 GitHub](https://github.com/cs50) · [Gradebook](https://cs50.me/cs50p)
 - [Python 官方文档](https://docs.python.org/3/) · [CS50 Docs](https://cs50.readthedocs.io/)
 
 课程材料由 David J. Malan 讲授，遵循 [CC BY-NC-SA 4.0](https://cs50.harvard.edu/python/license/)，本仓库仅含个人作业代码。
