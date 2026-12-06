@@ -1,0 +1,27 @@
+[project]
+name = "cs50p"
+version = "0.1.0"
+description = "Personal solutions for Harvard CS50P"
+requires-python = ">=3.12"
+dependencies = [
+    "emoji",
+    "fpdf2",
+    "inflect",
+    "pillow",
+    "pyfiglet",
+    "pytest",
+    "requests",
+    "tabulate",
+    "validators",
+]
+
+[dependency-groups]
+dev = [
+    "ruff",
+]
+
+[tool.uv]
+package = false
+
+[tool.ruff]
+line-length = 100
