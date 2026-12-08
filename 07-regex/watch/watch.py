@@ -7,7 +7,7 @@ def main():
 
 def parse(s):
     if match := re.search(
-        r'<iframe[^>]*\bsrc="https?://(?:www\.)?youtube\.com/embed/([a-zA-Z0-9_-]+)"',
+        r'<iframe\s(?:[^>]*\s)?src="https?://(?:www\.)?youtube\.com/embed/([a-zA-Z0-9_-]+)"[^>]*>',
         s,
     ):
         return f"https://youtu.be/{match.group(1)}"

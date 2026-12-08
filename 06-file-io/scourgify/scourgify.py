@@ -13,8 +13,8 @@ try:
     with open(input_path) as infile:
         students = []
         for row in csv.DictReader(infile):
-            last, first = row["name"].split(", ")
-            students.append({"first": first, "last": last, "house": row["house"]})
+            last, first = row["name"].split(",")
+            students.append({"first": first.strip(), "last": last.strip(), "house": row["house"]})
 except FileNotFoundError:
     sys.exit(f"Could not read {input_path}")
 

@@ -2,8 +2,10 @@ import sys
 
 import requests
 
-if len(sys.argv) != 2:
+if len(sys.argv) < 2:
     sys.exit("Missing command-line argument")
+elif len(sys.argv) > 2:
+    sys.exit("Too many command-line arguments")
 
 try:
     amount = float(sys.argv[1])

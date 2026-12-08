@@ -19,11 +19,15 @@ def test_invalid_formats_and_ranges():
     with pytest.raises(ValueError):
         convert("9:60 AM to 5:00 PM")
     with pytest.raises(ValueError):
+        convert("9:00 AM to 5:60 PM")
+    with pytest.raises(ValueError):
         convert("13:00 AM to 5:00 PM")
     with pytest.raises(ValueError):
         convert("0:00 AM to 5:00 PM")
     with pytest.raises(ValueError):
         convert("9 AM - 5 PM")
+    with pytest.raises(ValueError):
+        convert("9 AM 5 PM")
     with pytest.raises(ValueError):
         convert("09:00 AM - 17:00 PM")
     with pytest.raises(ValueError):
