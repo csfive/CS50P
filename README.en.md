@@ -1,8 +1,8 @@
-# Harvard CS50 Python
+# Harvard CS50P
 
 [中文](./README.md) · English
 
-Personal solutions for Harvard [CS50 Python](https://cs50.harvard.edu/python/). Notes live at [CS Five](https://csfive.netlify.app/cs50p/).
+Personal solutions for Harvard [CS50P](https://cs50.harvard.edu/python/). Notes live at [CS Five](https://csfive.org/cs50p/).
 
 ## Progress
 

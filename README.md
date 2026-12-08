@@ -1,8 +1,8 @@
-# Harvard CS50 Python
+# Harvard CS50P
 
 中文 · [English](./README.en.md)
 
-哈佛 [CS50 Python](https://cs50.harvard.edu/python/) 个人作业代码，配套笔记见 [CS Five](https://csfive.netlify.app/cs50p/)。
+哈佛 [CS50P](https://cs50.harvard.edu/python/) 个人作业代码，配套笔记见 [CS Five](https://csfive.org/cs50p/)。
 
 ## 进度
 
