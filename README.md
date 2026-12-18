@@ -18,7 +18,7 @@
 | 7 | [Regular Expressions](https://cs50.harvard.edu/python/weeks/7/) | [Pset 7](https://cs50.harvard.edu/python/psets/7/) | [07-regex](./07-regex) | ✅ |
 | 8 | [Object-Oriented Programming](https://cs50.harvard.edu/python/weeks/8/) | [Pset 8](https://cs50.harvard.edu/python/psets/8/) | [08-oop](./08-oop) | ✅ |
 | 9 | [Et Cetera](https://cs50.harvard.edu/python/weeks/9/) | — | — | ✅ |
-| ✦ | [Final Project](https://cs50.harvard.edu/python/project/) | — | — | ⏸️ |
+| ✦ | [Final Project](https://cs50.harvard.edu/python/project/) | — | [dashboard](https://github.com/csfive/dashboard/blob/main/scripts/sync_data.py) | ✅ |
 
 ## 本地运行
 
